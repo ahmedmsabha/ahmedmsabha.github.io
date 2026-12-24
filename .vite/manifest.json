@@ -1,0 +1,79 @@
+{
+  "_three.module-CAB1Bf_Z.js": {
+    "file": "assets/three.module-CAB1Bf_Z.js",
+    "name": "three.module"
+  },
+  "index.html": {
+    "file": "assets/app-DkqaA57P.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/react-dom/client.js",
+      "src/scene/models/stage.ts",
+      "src/lib/motion-features.ts",
+      "src/scene/shore-scene.ts"
+    ],
+    "css": [
+      "assets/app-BvwTh1pr.css"
+    ],
+    "assets": [
+      "assets/alexandria-arabic-wght-normal-BMWQQIfH.woff2",
+      "assets/alexandria-vietnamese-wght-normal-DvU6pLYV.woff2",
+      "assets/alexandria-latin-ext-wght-normal-CJ9LaFMc.woff2",
+      "assets/alexandria-latin-wght-normal-9GNYQ01K.woff2"
+    ]
+  },
+  "node_modules/@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2": {
+    "file": "assets/alexandria-arabic-wght-normal-BMWQQIfH.woff2",
+    "src": "node_modules/@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/alexandria/files/alexandria-latin-ext-wght-normal.woff2": {
+    "file": "assets/alexandria-latin-ext-wght-normal-CJ9LaFMc.woff2",
+    "src": "node_modules/@fontsource-variable/alexandria/files/alexandria-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/alexandria/files/alexandria-latin-wght-normal.woff2": {
+    "file": "assets/alexandria-latin-wght-normal-9GNYQ01K.woff2",
+    "src": "node_modules/@fontsource-variable/alexandria/files/alexandria-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/alexandria/files/alexandria-vietnamese-wght-normal.woff2": {
+    "file": "assets/alexandria-vietnamese-wght-normal-DvU6pLYV.woff2",
+    "src": "node_modules/@fontsource-variable/alexandria/files/alexandria-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/react-dom/client.js": {
+    "file": "assets/client-DgcNHYJr.js",
+    "name": "client",
+    "src": "node_modules/react-dom/client.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/lib/motion-features.ts": {
+    "file": "assets/motion-features-NyJZVu7h.js",
+    "name": "motion-features",
+    "src": "src/lib/motion-features.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/scene/models/stage.ts": {
+    "file": "assets/stage-Bdewe1F_.js",
+    "name": "stage",
+    "src": "src/scene/models/stage.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-CAB1Bf_Z.js"
+    ]
+  },
+  "src/scene/shore-scene.ts": {
+    "file": "assets/shore-scene-DBUaGd3n.js",
+    "name": "shore-scene",
+    "src": "src/scene/shore-scene.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-CAB1Bf_Z.js"
+    ]
+  }
+}
