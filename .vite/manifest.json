@@ -1,10 +1,10 @@
 {
-  "_three.module-CAB1Bf_Z.js": {
-    "file": "assets/three.module-CAB1Bf_Z.js",
+  "_three.module-Ce7LCjPV.js": {
+    "file": "assets/three.module-Ce7LCjPV.js",
     "name": "three.module"
   },
   "index.html": {
-    "file": "assets/app-DkqaA57P.js",
+    "file": "assets/app-DqQm4bHg.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -15,7 +15,7 @@
       "src/scene/shore-scene.ts"
     ],
     "css": [
-      "assets/app-BvwTh1pr.css"
+      "assets/app-DO-lX8mW.css"
     ],
     "assets": [
       "assets/alexandria-arabic-wght-normal-BMWQQIfH.woff2",
@@ -41,7 +41,7 @@
     "src": "node_modules/@fontsource-variable/alexandria/files/alexandria-vietnamese-wght-normal.woff2"
   },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-DgcNHYJr.js",
+    "file": "assets/client-Df3iaVCG.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,
@@ -50,7 +50,7 @@
     ]
   },
   "src/lib/motion-features.ts": {
-    "file": "assets/motion-features-NyJZVu7h.js",
+    "file": "assets/motion-features-CctqZ9SS.js",
     "name": "motion-features",
     "src": "src/lib/motion-features.ts",
     "isDynamicEntry": true,
@@ -59,21 +59,21 @@
     ]
   },
   "src/scene/models/stage.ts": {
-    "file": "assets/stage-Bdewe1F_.js",
+    "file": "assets/stage-BBV_gjVc.js",
     "name": "stage",
     "src": "src/scene/models/stage.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three.module-CAB1Bf_Z.js"
+      "_three.module-Ce7LCjPV.js"
     ]
   },
   "src/scene/shore-scene.ts": {
-    "file": "assets/shore-scene-DBUaGd3n.js",
+    "file": "assets/shore-scene-MMtz50-N.js",
     "name": "shore-scene",
     "src": "src/scene/shore-scene.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three.module-CAB1Bf_Z.js"
+      "_three.module-Ce7LCjPV.js"
     ]
   }
 }
